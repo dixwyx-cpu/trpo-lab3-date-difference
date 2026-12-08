@@ -1,0 +1,29 @@
+### Проверка состояния сервера
+GET http://localhost:3000/health
+
+### Успешный запрос: 9 дней
+POST http://localhost:3000/api/date-difference
+Content-Type: application/json
+
+{
+  "date1": "01.01.2024",
+  "date2": "10.01.2024"
+}
+
+### Високосный год: 2 дня
+POST http://localhost:3000/api/date-difference
+Content-Type: application/json
+
+{
+  "date1": "28.02.2024",
+  "date2": "01.03.2024"
+}
+
+### Ошибка: несуществующая дата
+POST http://localhost:3000/api/date-difference
+Content-Type: application/json
+
+{
+  "date1": "31.02.2024",
+  "date2": "01.03.2024"
+}

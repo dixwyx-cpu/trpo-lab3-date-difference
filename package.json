@@ -1,0 +1,16 @@
+{
+  "name": "trpo-lab3-date-difference",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Лабораторная работа № 3 по ТРПО: endpoint для вычисления количества дней между двумя датами (вариант 12).",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/date-difference.test.js",
+    "client": "node client.js"
+  }
+}
